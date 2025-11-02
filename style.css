@@ -1,0 +1,64 @@
+/* All common css start */
+
+*{
+    margin: 0;
+    padding: 0;
+   
+}
+a{
+    text-decoration: none;
+}
+ul,
+ol{
+   list-style-type: none;
+}
+.container{
+    width: 1170px;
+    margin: 0 auto;
+}
+/* All common css end */
+
+/* Header part start */
+.headerpart{
+  
+    background: green;}
+.menu ul li{
+display: inline-block;
+}
+.menu ul li a{
+    padding: 0 20px;
+    text-transform: uppercase;
+    color:rgba(0, 0, 255, 0.5);
+    line-height: 80px;
+      font-family: "Oswald", sans-serif;
+      font-weight: 700;
+      font-size:20px ;
+      transition: all linear 4s;
+}
+.menu ul a:hover{
+    color:red
+}
+/* Header part end */
+/* .banner part start   */
+.bannerpart{
+    padding: 200px 0px;
+background: url(../images/7.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+} 
+.overlay{
+  padding:200px 0px;
+  background: rgba(0, 0, 0, 0.096);
+}
+
+  .bannertext h1 { 
+    padding: 0px;
+   text-transform: none;
+  text-align: center;
+  color: green;
+  text-transform: uppercase;
+  }
+
+
+
+/* banner part end  */ 
